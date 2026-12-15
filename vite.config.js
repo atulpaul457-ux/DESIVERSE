@@ -1,2 +1,2 @@
 import { defineConfig } from 'vite';
-export default defineConfig({ base: '/DESIVERSE/' });
+export default defineConfig({ base: '/' });
